@@ -4,7 +4,7 @@
 
 A curated guide to vision-language-action (VLA) models for robotics: language-conditioned action prediction, released checkpoints, fine-tuning methods and inference interfaces.
 
-**21 curated projects and resources.** Source review: **2026-12-17**. Read the [project reviews and findings](reviews/2026-12-17.md), with [exact source revisions](reviews/sources.json). See the [research expansion](reviews/2026-12-17-round-2.md) for additional project reviews.
+**24 curated projects and resources.** Source review: **2026-12-17**. Read the [project reviews and findings](reviews/2026-12-17.md), with [exact source revisions](reviews/sources.json). See the [research expansion](reviews/2026-12-17-round-2.md) for additional project reviews.
 
 The focus is the connection from images and instructions to robot actions. General vision-language models without an action interface belong elsewhere. World-model planning and joint future/action prediction are covered in RoboWMA; overlapping methods may be cross-linked. Released weights, training code and evaluation recipes are distinct artifacts.
 
@@ -17,6 +17,8 @@ The focus is the connection from images and instructions to robot actions. Gener
 - [Related generalist language-conditioned policies](#related-generalist-language-conditioned-policies)
 - [Spatial grounding and action representations](#spatial-grounding-and-action-representations)
 - [Dual-system and hierarchical policies](#dual-system-and-hierarchical-policies)
+- [Training implementations and compact backbones](#training-implementations-and-compact-backbones)
+- [Model families with noncommercial terms](#model-families-with-noncommercial-terms)
 - [Choosing a resource](#choosing-a-resource)
 - [Related directories](#related-directories)
 - [Review and licensing](#review-and-licensing)
@@ -45,6 +47,7 @@ The focus is the connection from images and instructions to robot actions. Gener
 | [LLaVA-VLA](https://github.com/OpenHelix-Team/LLaVA-VLA) | LLaVA-based policy combining multi-view images, proprioception, language and action chunks. | Training/evaluation code and 7B/compact checkpoint links; choose the matching vision tower, base model and robot action conventions. [MIT source](https://github.com/OpenHelix-Team/LLaVA-VLA/blob/cadf9e0cc807a96810a28bfdb2e3c694c1e696da/LICENSE). |
 | [OpenVLA-OFT](https://github.com/moojink/openvla-oft) | OpenVLA adaptation and action-chunk inference implementation with benchmark evaluation examples. | Fine-tuned checkpoint links; inherited OpenVLA/base-model licenses and normalization requirements still apply. [MIT code](https://github.com/moojink/openvla-oft/blob/e4287e94541f459edc4feabc4e181f537cd569a8/LICENSE). |
 | [RoboFlamingo](https://github.com/RoboFlamingo/RoboFlamingo) | Fine-tunes pretrained vision-language backbones for language-conditioned robot manipulation. | Publisher checkpoint links; vision/language backbones and CALVIN evaluation dependencies have separate requirements. [MIT code](https://github.com/RoboFlamingo/RoboFlamingo/blob/1475a07d043a62bb07ab11abfc71115bb72e2a16/LICENSE). |
+| [RoboVLMs](https://github.com/Robot-VLAs/RoboVLMs) | Configurable framework for adapting multiple vision-language backbones and action heads to robot observations and demonstrations. | Training/evaluation configurations and model links; package metadata declares Apache while a root license file was not confirmed. Backbone-specific dependencies differ. [Source terms](https://github.com/Robot-VLAs/RoboVLMs); a root license file was not confirmed. |
 | [VLA-Adapter](https://github.com/OpenHelix-Team/VLA-Adapter) | Compact VLA adaptation bridge with original and Pro task-policy variants. | Training and inference code, suite-specific checkpoint links, and an ALOHA deployment example; Pro and original variants require matching settings. [MIT source](https://github.com/OpenHelix-Team/VLA-Adapter/blob/23fa0c9c159e2aa04341cdd3e924f44061311060/LICENSE). |
 
 ## Related generalist language-conditioned policies
@@ -66,6 +69,18 @@ The focus is the connection from images and instructions to robot actions. Gener
 | Project · official source | What it provides | Available artifacts and conditions |
 |---|---|---|
 | [OpenHelix](https://github.com/OpenHelix-Team/OpenHelix) | Open research implementation combining a language/vision system with a separate robot-action policy. | Source and checkpoint folder links; this community research implementation is separate from Figure’s proprietary Helix product. [MIT source](https://github.com/OpenHelix-Team/OpenHelix/blob/d88867fa56977f401a7c89d62b9ebce87d8078f0/LICENSE). |
+
+## Training implementations and compact backbones
+
+| Project · official source | What it provides | Available artifacts and conditions |
+|---|---|---|
+| [TinyVLA](https://github.com/liyaxuanliyaxuan/TinyVLA) | Compact LLaVA/Pythia visual-language backbone combined with robot policy heads and action-data training workflows. | Training and Franka evaluation code, HDF5 data conventions and pretrained VLM backbone links; a trained robot-policy checkpoint was not confirmed. [MIT source](https://github.com/liyaxuanliyaxuan/TinyVLA/blob/94f441827b45e4f76316ef6a0ae443736dc93a5d/LICENSE). |
+
+## Model families with noncommercial terms
+
+| Project · official source | What it provides | Available artifacts and conditions |
+|---|---|---|
+| [SageVLA-A series / former InternVLA-A](https://github.com/Sage-PhysicalAI/SageVLA-A-series) | Versioned VLA family with robot-specific action normalization, deployment interfaces and earlier latent-foresight variants. | Current SageVLA-A2 checkpoints and deployment tutorials; older InternVLA-A1/A1.5 releases have separate branches. Code and the reviewed base weight card use noncommercial share-alike terms. [CC BY-NC-SA 4.0](https://github.com/Sage-PhysicalAI/SageVLA-A-series/blob/677cb150311868e44aa1cdfeb3ea2d994e468f36/LICENSE). |
 
 ## Choosing a resource
 

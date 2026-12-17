@@ -585,6 +585,91 @@
         }
       ],
       "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "RoboVLMs",
+      "category": "Adaptation and language-conditioned implementations",
+      "repository": "https://github.com/Robot-VLAs/RoboVLMs",
+      "sourceRevision": "b18f25c04d5488e5e68fcc569e116dae1f0672e0",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/Robot-VLAs/RoboVLMs/blob/b18f25c04d5488e5e68fcc569e116dae1f0672e0/README.md",
+          "sha256": "9e4faba9afadf60ecbf541223916d1406eeabc1195f76f7fe9966340aec7006e"
+        },
+        {
+          "path": "pyproject.toml",
+          "url": "https://github.com/Robot-VLAs/RoboVLMs/blob/b18f25c04d5488e5e68fcc569e116dae1f0672e0/pyproject.toml",
+          "sha256": "47d85141ecb431ac1ff2e4fb9a9c80d525d5ada4d762c9112843409d8acce7ce"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md",
+      "modelCard": {
+        "model": "robovlms/RoboVLMs",
+        "commit": "9c27425fa2bbd226b7d1449b492dbaeb68b675ee",
+        "gated": false,
+        "license": "apache-2.0",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/robovlms/RoboVLMs/raw/9c27425fa2bbd226b7d1449b492dbaeb68b675ee/README.md",
+        "sha256": "aa9335cace654c14f3e28298a9208a303f59ad5e70216ab900bdba628bf5f4ba"
+      }
+    },
+    {
+      "project": "TinyVLA",
+      "category": "Training implementations and compact backbones",
+      "repository": "https://github.com/liyaxuanliyaxuan/TinyVLA",
+      "sourceRevision": "94f441827b45e4f76316ef6a0ae443736dc93a5d",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/liyaxuanliyaxuan/TinyVLA/blob/94f441827b45e4f76316ef6a0ae443736dc93a5d/README.md",
+          "sha256": "2de62b4cce179e12ee0628b5e095ffd390dc16a4d915e8e50239bfdfda4d6306"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/liyaxuanliyaxuan/TinyVLA/blob/94f441827b45e4f76316ef6a0ae443736dc93a5d/LICENSE",
+          "sha256": "4666c312da313e6c46929f6695d06cf98a2e7359b9c7dcbb0ea232d01b32cd42"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "SageVLA-A series / former InternVLA-A",
+      "category": "Model families with noncommercial terms",
+      "repository": "https://github.com/Sage-PhysicalAI/SageVLA-A-series",
+      "sourceRevision": "677cb150311868e44aa1cdfeb3ea2d994e468f36",
+      "defaultBranch": "master",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/Sage-PhysicalAI/SageVLA-A-series/blob/677cb150311868e44aa1cdfeb3ea2d994e468f36/README.md",
+          "sha256": "805a611c61af5a13e75b1eeaae1bfc4b459b90b5718fd5d9b7436a89f980c4a1"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/Sage-PhysicalAI/SageVLA-A-series/blob/677cb150311868e44aa1cdfeb3ea2d994e468f36/LICENSE",
+          "sha256": "cc7133bff763ebfb8dd845200e5dd0309ee2ece5574732ff73dbacc9e3c9aa52"
+        },
+        {
+          "path": "tutorials/deploy.md",
+          "url": "https://github.com/Sage-PhysicalAI/SageVLA-A-series/blob/677cb150311868e44aa1cdfeb3ea2d994e468f36/tutorials/deploy.md",
+          "sha256": "51741eb441a601dbaed9f6a7c54c1af7e823dc906c7f49c7d97e094f63349f9b"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md",
+      "modelCard": {
+        "model": "InternRobotics/SageVLA-A2-base",
+        "commit": "de8f3625c0e65c2b8a9601bf6b0e59df76b60f7a",
+        "gated": false,
+        "license": "cc-by-nc-sa-4.0",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/InternRobotics/SageVLA-A2-base/raw/de8f3625c0e65c2b8a9601bf6b0e59df76b60f7a/README.md",
+        "sha256": "6ab515671d8cb9dd8a3646127945ef400f782ef0f9e2de0e59978032706c0957"
+      }
     }
   ]
 }
