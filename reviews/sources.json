@@ -1,0 +1,345 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-17",
+  "method": "Official source and selected artifact-card inspection; no independent execution",
+  "projects": [
+    {
+      "project": "CogACT",
+      "category": "Model families and released policies",
+      "repository": "https://github.com/microsoft/CogACT",
+      "sourceRevision": "b174a1b86deedfab4d198d935207e7bb0527994e",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/microsoft/CogACT/blob/b174a1b86deedfab4d198d935207e7bb0527994e/README.md",
+          "sha256": "ec6cf08f645cdb17869ba8d198ed923bfbe4d557406f4afaf9618fea2fb23e20"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/microsoft/CogACT/blob/b174a1b86deedfab4d198d935207e7bb0527994e/LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ],
+      "modelCard": {
+        "model": "CogACT/CogACT-Base",
+        "commit": "6550bf0992f162fc5d74f14ffee30771a9433363",
+        "gated": false,
+        "license": "mit",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/CogACT/CogACT-Base/raw/6550bf0992f162fc5d74f14ffee30771a9433363/README.md",
+        "sha256": "fe1835ed9bbc730c8687772bad47d6464620282b1f41982865da391fe5ffb3b7"
+      }
+    },
+    {
+      "project": "InternVLA-M1",
+      "category": "Model families and released policies",
+      "repository": "https://github.com/InternRobotics/InternVLA-M1",
+      "sourceRevision": "7f42cf279a3b15d79507b632d37921f5f2f073ba",
+      "defaultBranch": "InternVLA-M1",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/InternRobotics/InternVLA-M1/blob/7f42cf279a3b15d79507b632d37921f5f2f073ba/README.md",
+          "sha256": "7efe41ad976d2c52a948ef1f1e01aac3f063b410fa67946596b908d07d5c0900"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/InternRobotics/InternVLA-M1/blob/7f42cf279a3b15d79507b632d37921f5f2f073ba/LICENSE",
+          "sha256": "2f77954ce68a394220d80320194de0dbd70fefbecf360374d0e92c37d1b440c3"
+        }
+      ],
+      "modelCard": {
+        "model": "InternRobotics/InternVLA-M1",
+        "commit": "ce8a34244d1da9cf5136743f28f1a619168a5185",
+        "gated": false,
+        "license": "cc-by-nc-sa-4.0",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/InternRobotics/InternVLA-M1/raw/ce8a34244d1da9cf5136743f28f1a619168a5185/README.md",
+        "sha256": "3e0d9234e521d167c1629c0d8710deed9d6dfdd4f4a4014b429c5f0244060400"
+      }
+    },
+    {
+      "project": "Isaac GR00T",
+      "category": "Model families and released policies",
+      "repository": "https://github.com/NVIDIA/Isaac-GR00T",
+      "sourceRevision": "83485ee431d67abd90f3d7032e917df368bef05f",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/NVIDIA/Isaac-GR00T/blob/83485ee431d67abd90f3d7032e917df368bef05f/README.md",
+          "sha256": "929972230c8d3c4ceb7e7ef4e0795b3ef8d13b5f8c936ffae25fcd31f8b1a524"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/NVIDIA/Isaac-GR00T/blob/83485ee431d67abd90f3d7032e917df368bef05f/LICENSE",
+          "sha256": "93363510f62ce25ad1a47605b0b06ab335edd82f1a444531c58dd30b6e5a5a0c"
+        }
+      ],
+      "modelCard": {
+        "model": "nvidia/GR00T-N1.7-3B",
+        "commit": "373d34e2723d928870157d07dc216a19a624b5bb",
+        "gated": false,
+        "license": "other",
+        "licenseName": "nvidia-open-model-license",
+        "licenseLink": "https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/",
+        "url": "https://huggingface.co/nvidia/GR00T-N1.7-3B/raw/373d34e2723d928870157d07dc216a19a624b5bb/README.md",
+        "sha256": "d161fffe934aa018c9b37564191e3fda8a726d0f03ba90964dda3fc85ac67360"
+      }
+    },
+    {
+      "project": "MolmoAct2",
+      "category": "Model families and released policies",
+      "repository": "https://github.com/allenai/molmoact2",
+      "sourceRevision": "6070080a20321b4f498ab30f28e1d09ac465edb7",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/allenai/molmoact2/blob/6070080a20321b4f498ab30f28e1d09ac465edb7/README.md",
+          "sha256": "5b3cc2e6780938fbbf5d5f72f43368ff210b69b8d6cc0ff6daff8bfbdeef5909"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/allenai/molmoact2/blob/6070080a20321b4f498ab30f28e1d09ac465edb7/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "modelCard": {
+        "model": "allenai/MolmoAct2",
+        "commit": "e432d85f6e039edca44afb93c262f3084ab72a9c",
+        "gated": false,
+        "license": null,
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/allenai/MolmoAct2/raw/e432d85f6e039edca44afb93c262f3084ab72a9c/README.md",
+        "sha256": "3014af6b5cb1b5b49c2ff70c1315f19e5d8b227fa16b2a37d8cfe69826437539"
+      }
+    },
+    {
+      "project": "openpi",
+      "category": "Model families and released policies",
+      "repository": "https://github.com/Physical-Intelligence/openpi",
+      "sourceRevision": "215abfb217dbac7d5f1273282331b9b1866c0479",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/README.md",
+          "sha256": "567fc57766bd736664f50126cab8145af4071ca16cc5e238f2b11e369169c3b5"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/LICENSE",
+          "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+        }
+      ]
+    },
+    {
+      "project": "OpenVLA",
+      "category": "Model families and released policies",
+      "repository": "https://github.com/openvla/openvla",
+      "sourceRevision": "c8f03f48af692657d3060c19588038c7220e9af9",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/openvla/openvla/blob/c8f03f48af692657d3060c19588038c7220e9af9/README.md",
+          "sha256": "ba8e9a2884e38a8000dafc98af4116512e37b0e143dad2f940100482bfd6b75c"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/openvla/openvla/blob/c8f03f48af692657d3060c19588038c7220e9af9/LICENSE",
+          "sha256": "c4ee2ba5958af03d74b1d3dfa174e3749171d689fb4c23cc170749c05ae3eeb5"
+        }
+      ],
+      "modelCard": {
+        "model": "openvla/openvla-7b",
+        "commit": "47a0ec7fc4ec123775a391911046cf33cf9ed83f",
+        "gated": false,
+        "license": "mit",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/openvla/openvla-7b/raw/47a0ec7fc4ec123775a391911046cf33cf9ed83f/README.md",
+        "sha256": "16449c659127df8f4d0f43958be0d114be41e94317f5fc72740d84eab99c5624"
+      }
+    },
+    {
+      "project": "RDT",
+      "category": "Model families and released policies",
+      "repository": "https://github.com/thu-ml/RoboticsDiffusionTransformer",
+      "sourceRevision": "cd79363a1387e8f81c7724d070ef7e45fd23150f",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/thu-ml/RoboticsDiffusionTransformer/blob/cd79363a1387e8f81c7724d070ef7e45fd23150f/README.md",
+          "sha256": "aeebc41f97b5f6602ba106e35e3793c3b763e314b8e81ebf362f87463e7118b8"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/thu-ml/RoboticsDiffusionTransformer/blob/cd79363a1387e8f81c7724d070ef7e45fd23150f/LICENSE",
+          "sha256": "adbc4af1037769cef45a39dd2e2e012c66e171409517319ec91d5f3e4d0dff98"
+        }
+      ],
+      "modelCard": {
+        "model": "robotics-diffusion-transformer/rdt-1b",
+        "commit": "eb09036cc64ca4945051acbd1bd581d30a1d7711",
+        "gated": false,
+        "license": "mit",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/robotics-diffusion-transformer/rdt-1b/raw/eb09036cc64ca4945051acbd1bd581d30a1d7711/README.md",
+        "sha256": "aac6b8468d9706a864a0e72c10124fba02ddbc53a1b6fa514f100f1d2aa5ea48"
+      }
+    },
+    {
+      "project": "SmolVLA through LeRobot",
+      "category": "Model families and released policies",
+      "repository": "https://github.com/huggingface/lerobot",
+      "sourceRevision": "f77ac0d4368bc95c0fe02804dd6b75d2b2a5de69",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/huggingface/lerobot/blob/f77ac0d4368bc95c0fe02804dd6b75d2b2a5de69/README.md",
+          "sha256": "144fdf3440c18da7ae3534ee158c024fd5aaeb170fa5b63700ce3faa80d25324"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/huggingface/lerobot/blob/f77ac0d4368bc95c0fe02804dd6b75d2b2a5de69/LICENSE",
+          "sha256": "9e108af26a7ae92a6d2cb0273856a4a0a84da8819c2cffee8b2657cc4f905718"
+        }
+      ],
+      "modelCard": {
+        "model": "lerobot/smolvla_base",
+        "commit": "5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6",
+        "gated": false,
+        "license": "apache-2.0",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/lerobot/smolvla_base/raw/5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6/README.md",
+        "sha256": "1c4eab155e159a5fd3fd6c4d5f770c43f056665d73e11c0584e47f8b824d3c98"
+      }
+    },
+    {
+      "project": "UniVLA",
+      "category": "Model families and released policies",
+      "repository": "https://github.com/OpenDriveLab/UniVLA",
+      "sourceRevision": "0ab9e9dd3074ffa14fdd1a00aa2aa84e4f8e1352",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/OpenDriveLab/UniVLA/blob/0ab9e9dd3074ffa14fdd1a00aa2aa84e4f8e1352/README.md",
+          "sha256": "a2cb68335f467cb1f0988dd522ffbf82060c2e6e4d5782c007ff33a3f14e2bc5"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/OpenDriveLab/UniVLA/blob/0ab9e9dd3074ffa14fdd1a00aa2aa84e4f8e1352/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "modelCard": {
+        "model": "qwbu/univla-7b",
+        "commit": "968e2896809c00968e8fd936e052476ce5ac1bd0",
+        "gated": false,
+        "license": "apache-2.0",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/qwbu/univla-7b/raw/968e2896809c00968e8fd936e052476ce5ac1bd0/README.md",
+        "sha256": "1f5a4c83d0c3a7a8f0d6dcfbed004a866fdbe1ba9771e0c25d5ad2e058cebcbc"
+      }
+    },
+    {
+      "project": "X-VLA",
+      "category": "Model families and released policies",
+      "repository": "https://github.com/2toinf/X-VLA",
+      "sourceRevision": "e43cebae92628eb667f4c8b273bffd85e0127c0f",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/2toinf/X-VLA/blob/e43cebae92628eb667f4c8b273bffd85e0127c0f/README.md",
+          "sha256": "58f6bd3b4562a8fbb9e1ca9c0b7ec98472270ae1dc31c05421d8aa552f4200ac"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/2toinf/X-VLA/blob/e43cebae92628eb667f4c8b273bffd85e0127c0f/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "modelCard": {
+        "model": "2toINF/X-VLA-Libero",
+        "commit": "129e71460678b7236cee6fc9707f09d9fa0c3590",
+        "gated": false,
+        "license": "apache-2.0",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/2toINF/X-VLA-Libero/raw/129e71460678b7236cee6fc9707f09d9fa0c3590/README.md",
+        "sha256": "23d93eb3072c8f2e50e0c136fd6a4ee4b9cc51a327d5c4f9d9c9c9ad6251a856"
+      }
+    },
+    {
+      "project": "OpenVLA-OFT",
+      "category": "Adaptation and language-conditioned implementations",
+      "repository": "https://github.com/moojink/openvla-oft",
+      "sourceRevision": "e4287e94541f459edc4feabc4e181f537cd569a8",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/moojink/openvla-oft/blob/e4287e94541f459edc4feabc4e181f537cd569a8/README.md",
+          "sha256": "46edf12db33742c6b303135cccc925e1499de2fd30a38bf731ea2a133dc38ae3"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/moojink/openvla-oft/blob/e4287e94541f459edc4feabc4e181f537cd569a8/LICENSE",
+          "sha256": "53f449ef3886b1ccd71039d9a75a9f503fda1a6912e4095d1d72e2ac7b8767bd"
+        }
+      ],
+      "modelCard": {
+        "model": "moojink/openvla-7b-oft-finetuned-libero-spatial",
+        "commit": "6d0231af0e48c5985f1ff86908f4674b84bc049b",
+        "gated": false,
+        "license": "mit",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/moojink/openvla-7b-oft-finetuned-libero-spatial/raw/6d0231af0e48c5985f1ff86908f4674b84bc049b/README.md",
+        "sha256": "ae0865fc0b8b3f615ff266a679f36f78f6a84141884a33271d3091ff8d7f1d15"
+      }
+    },
+    {
+      "project": "RoboFlamingo",
+      "category": "Adaptation and language-conditioned implementations",
+      "repository": "https://github.com/RoboFlamingo/RoboFlamingo",
+      "sourceRevision": "1475a07d043a62bb07ab11abfc71115bb72e2a16",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/RoboFlamingo/RoboFlamingo/blob/1475a07d043a62bb07ab11abfc71115bb72e2a16/README.md",
+          "sha256": "c0b49d8da5a61dc5d25e3d96f9df19ed5362b403dae11cb2d19a45e899ce7c64"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/RoboFlamingo/RoboFlamingo/blob/1475a07d043a62bb07ab11abfc71115bb72e2a16/LICENSE",
+          "sha256": "6db09be523d1e5b158af85e8e5f30a83fd4ec1d5fecd827580539067e45be503"
+        }
+      ],
+      "modelCard": {
+        "model": "roboflamingo/RoboFlamingo",
+        "commit": "b08c0a2ac4d2a92927ddc066e3eb077319bc5a94",
+        "gated": false,
+        "license": "mit",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/roboflamingo/RoboFlamingo/raw/b08c0a2ac4d2a92927ddc066e3eb077319bc5a94/README.md",
+        "sha256": "773711ee985bc8b1667af7816c01993cd300fa9f0736e764ea38a537c8c135c7"
+      }
+    }
+  ]
+}
