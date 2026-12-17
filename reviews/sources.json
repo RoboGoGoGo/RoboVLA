@@ -340,6 +340,66 @@
         "url": "https://huggingface.co/roboflamingo/RoboFlamingo/raw/b08c0a2ac4d2a92927ddc066e3eb077319bc5a94/README.md",
         "sha256": "773711ee985bc8b1667af7816c01993cd300fa9f0736e764ea38a537c8c135c7"
       }
+    },
+    {
+      "project": "Octo",
+      "category": "Related generalist language-conditioned policies",
+      "repository": "https://github.com/octo-models/octo",
+      "sourceRevision": "241fb3514b7c40957a86d869fecb7c7fc353f540",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/octo-models/octo/blob/241fb3514b7c40957a86d869fecb7c7fc353f540/README.md",
+          "sha256": "057e41b4866d4c1c19eaf8882c5f1551594476f1b2193f52ec626833381de262"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/octo-models/octo/blob/241fb3514b7c40957a86d869fecb7c7fc353f540/LICENSE",
+          "sha256": "8c891a7dd06fdaa873aa011ff0b2773a3ccfe6d123f6b9a9fc589db718aec1d1"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md",
+      "modelCard": {
+        "model": "rail-berkeley/octo-base-1.5",
+        "commit": "ee3c10e8edd6ce2e8b1e8744d3c6fba4097bed48",
+        "gated": false,
+        "license": "mit",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/rail-berkeley/octo-base-1.5/raw/ee3c10e8edd6ce2e8b1e8744d3c6fba4097bed48/README.md",
+        "sha256": "0a0491b6bb70312e6b52d5131e88b9e4eb70d4e32e54053545ab9e2639a340e6"
+      }
+    },
+    {
+      "project": "Magma",
+      "category": "Model families and released policies",
+      "repository": "https://github.com/microsoft/Magma",
+      "sourceRevision": "e373780359f99d09344a8399afe8a818d81ac4e0",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/microsoft/Magma/blob/e373780359f99d09344a8399afe8a818d81ac4e0/README.md",
+          "sha256": "8aaf8feff6e1d5a533c01afd8afc0cfc0700f0c1c73ba47949b56c11fb8ab5be"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/microsoft/Magma/blob/e373780359f99d09344a8399afe8a818d81ac4e0/LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md",
+      "modelCard": {
+        "model": "microsoft/Magma-8B",
+        "commit": "4159b1dedade8f88b5bbaaae7810299dee5228f5",
+        "gated": false,
+        "license": "mit",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/microsoft/Magma-8B/raw/4159b1dedade8f88b5bbaaae7810299dee5228f5/README.md",
+        "sha256": "ada796263727e74e22e3c7a531c62c04fbeb62165761e37528314d9d8f9645a6"
+      }
     }
   ]
 }

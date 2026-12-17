@@ -4,7 +4,7 @@
 
 A curated guide to vision-language-action (VLA) models for robotics: language-conditioned action prediction, released checkpoints, fine-tuning methods and inference interfaces.
 
-**12 curated projects and resources.** Source review: **2026-12-17**. Read the [project reviews and findings](reviews/2026-12-17.md), with [exact source revisions](reviews/sources.json).
+**14 curated projects and resources.** Source review: **2026-12-17**. Read the [project reviews and findings](reviews/2026-12-17.md), with [exact source revisions](reviews/sources.json). See the [research expansion](reviews/2026-12-17-round-2.md) for additional project reviews.
 
 The focus is the connection from images and instructions to robot actions. General vision-language models without an action interface belong elsewhere. World-model planning and joint future/action prediction are covered in RoboWMA; overlapping methods may be cross-linked. Released weights, training code and evaluation recipes are distinct artifacts.
 
@@ -14,6 +14,7 @@ The focus is the connection from images and instructions to robot actions. Gener
 
 - [Model families and released policies](#model-families-and-released-policies)
 - [Adaptation and language-conditioned implementations](#adaptation-and-language-conditioned-implementations)
+- [Related generalist language-conditioned policies](#related-generalist-language-conditioned-policies)
 - [Choosing a resource](#choosing-a-resource)
 - [Related directories](#related-directories)
 - [Review and licensing](#review-and-licensing)
@@ -25,6 +26,7 @@ The focus is the connection from images and instructions to robot actions. Gener
 | [CogACT](https://github.com/microsoft/CogACT) | Componentized VLA with a vision-language cognition backbone and diffusion action module. | Code, checkpoint links, SimplerEnv evaluation and a server/client deployment example; retain source-dataset action normalization. [MIT code](https://github.com/microsoft/CogACT/blob/b174a1b86deedfab4d198d935207e7bb0527994e/LICENSE). |
 | [InternVLA-M1](https://github.com/InternRobotics/InternVLA-M1) | Spatially guided training framework with separate language and action heads. | MIT code; the reviewed [main checkpoint card](https://huggingface.co/InternRobotics/InternVLA-M1) declares CC BY-NC-SA 4.0 weights. Inspect task-specific checkpoint terms. [MIT code](https://github.com/InternRobotics/InternVLA-M1/blob/7f42cf279a3b15d79507b632d37921f5f2f073ba/LICENSE). |
 | [Isaac GR00T](https://github.com/NVIDIA/Isaac-GR00T) | Humanoid-oriented action models with embodiment interfaces and fine-tuning workflows. | Code and publisher checkpoint links; model weights use separate NVIDIA terms and dependencies can require gated access. [Apache-2.0 code](https://github.com/NVIDIA/Isaac-GR00T/blob/83485ee431d67abd90f3d7032e917df368bef05f/LICENSE). |
+| [Magma](https://github.com/microsoft/Magma) | Multimodal agent foundation model with robot-action and digital-interaction evaluation paths. | Released checkpoint, inference/training paths and robot evaluation examples; digital UI actions and robot motor actions use different interfaces. [MIT source](https://github.com/microsoft/Magma/blob/e373780359f99d09344a8399afe8a818d81ac4e0/LICENSE). |
 | [MolmoAct2](https://github.com/allenai/molmoact2) | Action-reasoning models joining visual-language representations to a continuous action expert. | Base and robot/benchmark-specific checkpoint links; select the matching embodiment and inspect each model card. [Apache-2.0 code](https://github.com/allenai/molmoact2/blob/6070080a20321b4f498ab30f28e1d09ac465edb7/LICENSE). |
 | [openpi](https://github.com/Physical-Intelligence/openpi) | Training, adaptation and inference for the Physical Intelligence pi model family. | Base checkpoints and example policies; camera/state/action bindings and checkpoint-specific terms remain part of deployment. [Apache-2.0 code](https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/LICENSE). |
 | [OpenVLA](https://github.com/openvla/openvla) | Open vision-language-action model with pretraining, fine-tuning and inference examples. | Released checkpoints; underlying Llama/base-model terms can apply independently of the source license. [MIT code](https://github.com/openvla/openvla/blob/c8f03f48af692657d3060c19588038c7220e9af9/LICENSE). |
@@ -39,6 +41,12 @@ The focus is the connection from images and instructions to robot actions. Gener
 |---|---|---|
 | [OpenVLA-OFT](https://github.com/moojink/openvla-oft) | OpenVLA adaptation and action-chunk inference implementation with benchmark evaluation examples. | Fine-tuned checkpoint links; inherited OpenVLA/base-model licenses and normalization requirements still apply. [MIT code](https://github.com/moojink/openvla-oft/blob/e4287e94541f459edc4feabc4e181f537cd569a8/LICENSE). |
 | [RoboFlamingo](https://github.com/RoboFlamingo/RoboFlamingo) | Fine-tunes pretrained vision-language backbones for language-conditioned robot manipulation. | Publisher checkpoint links; vision/language backbones and CALVIN evaluation dependencies have separate requirements. [MIT code](https://github.com/RoboFlamingo/RoboFlamingo/blob/1475a07d043a62bb07ab11abfc71115bb72e2a16/LICENSE). |
+
+## Related generalist language-conditioned policies
+
+| Project · official source | What it provides | Available artifacts and conditions |
+|---|---|---|
+| [Octo](https://github.com/octo-models/octo) | Generalist transformer robot policy with language or goal-image conditioning and diffusion action heads. | Pretrained base/small checkpoints, fine-tuning and inference notebooks; match observation tokens, action heads, task conditioning and normalization. [MIT source](https://github.com/octo-models/octo/blob/241fb3514b7c40957a86d869fecb7c7fc353f540/LICENSE). |
 
 ## Choosing a resource
 
