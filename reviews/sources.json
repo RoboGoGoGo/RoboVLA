@@ -400,6 +400,191 @@
         "url": "https://huggingface.co/microsoft/Magma-8B/raw/4159b1dedade8f88b5bbaaae7810299dee5228f5/README.md",
         "sha256": "ada796263727e74e22e3c7a531c62c04fbeb62165761e37528314d9d8f9645a6"
       }
+    },
+    {
+      "project": "SpatialVLA",
+      "category": "Spatial grounding and action representations",
+      "repository": "https://github.com/SpatialVLA/SpatialVLA",
+      "sourceRevision": "18fd74b2a633ec8d9ec7aadcd803969555cc9fbd",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/SpatialVLA/SpatialVLA/blob/18fd74b2a633ec8d9ec7aadcd803969555cc9fbd/README.md",
+          "sha256": "b1a65fd6bda9000447a178e19c6a3badb9943f56a8aa48ee00e6f889b5e3225a"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md",
+      "modelCard": {
+        "model": "IPEC-COMMUNITY/spatialvla-4b-224-pt",
+        "commit": "886c4557dfde53b44c0f74fde7d89bf83a26c3cd",
+        "gated": false,
+        "license": "mit",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/IPEC-COMMUNITY/spatialvla-4b-224-pt/raw/886c4557dfde53b44c0f74fde7d89bf83a26c3cd/README.md",
+        "sha256": "92c62c36d6a017c75d201025f23771b74aeb93774335aaff0d902f4fe23b854c"
+      }
+    },
+    {
+      "project": "LingBot-VLA",
+      "category": "Model families and released policies",
+      "repository": "https://github.com/Robbyant/lingbot-vla",
+      "sourceRevision": "4eb34b7693a0565c67433f8fac9c59a2e67eb60b",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/Robbyant/lingbot-vla/blob/4eb34b7693a0565c67433f8fac9c59a2e67eb60b/README.md",
+          "sha256": "927ef2ef4186c01bc411d564a815119ad882d2882f7b101264552796c867f44c"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/Robbyant/lingbot-vla/blob/4eb34b7693a0565c67433f8fac9c59a2e67eb60b/LICENSE",
+          "sha256": "63b052b2e017d82d657a9cbcb6289fb61f830a61efe366eaa0bca9a9ca8875cd"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md",
+      "modelCard": {
+        "model": "robbyant/lingbot-vla-4b",
+        "commit": "87712223fb463f0f6a6565f8feba64c35418e393",
+        "gated": false,
+        "license": null,
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/robbyant/lingbot-vla-4b/raw/87712223fb463f0f6a6565f8feba64c35418e393/README.md",
+        "sha256": "fea3f990adccdbc419cf37eb7d64329b6f0b8cfe7db63a1fa1926503c2afaa3e"
+      }
+    },
+    {
+      "project": "VLA-Adapter",
+      "category": "Adaptation and language-conditioned implementations",
+      "repository": "https://github.com/OpenHelix-Team/VLA-Adapter",
+      "sourceRevision": "23fa0c9c159e2aa04341cdd3e924f44061311060",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/OpenHelix-Team/VLA-Adapter/blob/23fa0c9c159e2aa04341cdd3e924f44061311060/README.md",
+          "sha256": "85236defbad113b9e37e9f6cf8c4576c496436e7c357dd65dfee5a8a253a4186"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/OpenHelix-Team/VLA-Adapter/blob/23fa0c9c159e2aa04341cdd3e924f44061311060/LICENSE",
+          "sha256": "74412af245ed41bac5eb140381270943268bc4675997650be8bde3227b19e4a7"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md",
+      "modelCard": {
+        "model": "VLA-Adapter/LIBERO-Long-Pro",
+        "commit": "9e21d603e53c8602919b9a1d90201b329e673f6b",
+        "gated": false,
+        "license": "mit",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/VLA-Adapter/LIBERO-Long-Pro/raw/9e21d603e53c8602919b9a1d90201b329e673f6b/README.md",
+        "sha256": "1de604745b8c33192266a6f042f6d0e68fa73df1eea2213156fb509afef5939f"
+      }
+    },
+    {
+      "project": "OpenHelix",
+      "category": "Dual-system and hierarchical policies",
+      "repository": "https://github.com/OpenHelix-Team/OpenHelix",
+      "sourceRevision": "d88867fa56977f401a7c89d62b9ebce87d8078f0",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/OpenHelix-Team/OpenHelix/blob/d88867fa56977f401a7c89d62b9ebce87d8078f0/README.md",
+          "sha256": "7b4dda7dada6ebb9512433b7793245d7cf6e9952e7cb807dd3cb1352744845f6"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/OpenHelix-Team/OpenHelix/blob/d88867fa56977f401a7c89d62b9ebce87d8078f0/LICENSE",
+          "sha256": "0c1710bf27fc7c4827e518235d6ea91af0bcf2ebf98410795500272151669ee4"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "ReconVLA",
+      "category": "Spatial grounding and action representations",
+      "repository": "https://github.com/OpenHelix-Team/ReconVLA",
+      "sourceRevision": "047ccd9f3278161dcf82d731716e466e1209ef1c",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/OpenHelix-Team/ReconVLA/blob/047ccd9f3278161dcf82d731716e466e1209ef1c/README.md",
+          "sha256": "947565f80720cce0429338bce416346fda71d5d73cb8bea1d184529be754dd01"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/OpenHelix-Team/ReconVLA/blob/047ccd9f3278161dcf82d731716e466e1209ef1c/LICENSE",
+          "sha256": "ec6faa066dba8177ced2cf5991359139a55021be32d9968ef5a9187852362ffe"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md",
+      "modelCard": {
+        "model": "zzyzyzy/ReconVLA",
+        "commit": "8fbe73e804f22abe67f7080e54dde21a37809315",
+        "gated": false,
+        "license": "apache-2.0",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/zzyzyzy/ReconVLA/raw/8fbe73e804f22abe67f7080e54dde21a37809315/README.md",
+        "sha256": "0ca377fc1556c6c0b37e0a24a39d2e9c85c1a1e7edef28626d56029dfb96a631"
+      }
+    },
+    {
+      "project": "LLaVA-VLA",
+      "category": "Adaptation and language-conditioned implementations",
+      "repository": "https://github.com/OpenHelix-Team/LLaVA-VLA",
+      "sourceRevision": "cadf9e0cc807a96810a28bfdb2e3c694c1e696da",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/OpenHelix-Team/LLaVA-VLA/blob/cadf9e0cc807a96810a28bfdb2e3c694c1e696da/README.md",
+          "sha256": "5ae28fc4edcdb03b20ab1c47dbf9b252be8c07f03d4682f45e155b735830d671"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/OpenHelix-Team/LLaVA-VLA/blob/cadf9e0cc807a96810a28bfdb2e3c694c1e696da/LICENSE",
+          "sha256": "eb6ac2d3f85b87ecbef35f805662bf3debe0d2676a52d2a10032f44245f14523"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md",
+      "modelCard": {
+        "model": "chenpyyy/LLaVA-VLA",
+        "commit": "a93c870d60149c9db13fb144a6438c3db8cd32c7",
+        "gated": false,
+        "license": "mit",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/chenpyyy/LLaVA-VLA/raw/a93c870d60149c9db13fb144a6438c3db8cd32c7/README.md",
+        "sha256": "d8d7a46d41a1a37fe4f0a5f637bf55c649310185329127d8a2204632e480be17"
+      }
+    },
+    {
+      "project": "RT-1 Robotics Transformer",
+      "category": "Related generalist language-conditioned policies",
+      "repository": "https://github.com/google-research/robotics_transformer",
+      "sourceRevision": "4569641b8111f3f402c32d8e24becd2a6e952ecc",
+      "defaultBranch": "master",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/google-research/robotics_transformer/blob/4569641b8111f3f402c32d8e24becd2a6e952ecc/README.md",
+          "sha256": "c1997780d18d2482894f1b61e7d5e8f9ed844059c4fe246af3089b445119f41d"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/google-research/robotics_transformer/blob/4569641b8111f3f402c32d8e24becd2a6e952ecc/LICENSE",
+          "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
     }
   ]
 }
