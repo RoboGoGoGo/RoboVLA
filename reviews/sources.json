@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-12-17",
-  "method": "Official source and selected artifact-card inspection; no independent execution",
+  "reviewedAt": "2026-12-19",
+  "method": "Official papers, source repositories and selected model cards. No independent execution.",
   "projects": [
     {
       "project": "CogACT",
@@ -30,7 +30,8 @@
         "licenseLink": null,
         "url": "https://huggingface.co/CogACT/CogACT-Base/raw/6550bf0992f162fc5d74f14ffee30771a9433363/README.md",
         "sha256": "fe1835ed9bbc730c8687772bad47d6464620282b1f41982865da391fe5ffb3b7"
-      }
+      },
+      "reviewedAt": "2026-12-17"
     },
     {
       "project": "InternVLA-M1",
@@ -59,7 +60,8 @@
         "licenseLink": null,
         "url": "https://huggingface.co/InternRobotics/InternVLA-M1/raw/ce8a34244d1da9cf5136743f28f1a619168a5185/README.md",
         "sha256": "3e0d9234e521d167c1629c0d8710deed9d6dfdd4f4a4014b429c5f0244060400"
-      }
+      },
+      "reviewedAt": "2026-12-17"
     },
     {
       "project": "Isaac GR00T",
@@ -88,7 +90,8 @@
         "licenseLink": "https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/",
         "url": "https://huggingface.co/nvidia/GR00T-N1.7-3B/raw/373d34e2723d928870157d07dc216a19a624b5bb/README.md",
         "sha256": "d161fffe934aa018c9b37564191e3fda8a726d0f03ba90964dda3fc85ac67360"
-      }
+      },
+      "reviewedAt": "2026-12-17"
     },
     {
       "project": "MolmoAct2",
@@ -117,7 +120,8 @@
         "licenseLink": null,
         "url": "https://huggingface.co/allenai/MolmoAct2/raw/e432d85f6e039edca44afb93c262f3084ab72a9c/README.md",
         "sha256": "3014af6b5cb1b5b49c2ff70c1315f19e5d8b227fa16b2a37d8cfe69826437539"
-      }
+      },
+      "reviewedAt": "2026-12-17"
     },
     {
       "project": "openpi",
@@ -136,7 +140,8 @@
           "url": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/LICENSE",
           "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
         }
-      ]
+      ],
+      "reviewedAt": "2026-12-17"
     },
     {
       "project": "OpenVLA",
@@ -165,7 +170,8 @@
         "licenseLink": null,
         "url": "https://huggingface.co/openvla/openvla-7b/raw/47a0ec7fc4ec123775a391911046cf33cf9ed83f/README.md",
         "sha256": "16449c659127df8f4d0f43958be0d114be41e94317f5fc72740d84eab99c5624"
-      }
+      },
+      "reviewedAt": "2026-12-17"
     },
     {
       "project": "RDT",
@@ -194,7 +200,8 @@
         "licenseLink": null,
         "url": "https://huggingface.co/robotics-diffusion-transformer/rdt-1b/raw/eb09036cc64ca4945051acbd1bd581d30a1d7711/README.md",
         "sha256": "aac6b8468d9706a864a0e72c10124fba02ddbc53a1b6fa514f100f1d2aa5ea48"
-      }
+      },
+      "reviewedAt": "2026-12-17"
     },
     {
       "project": "SmolVLA through LeRobot",
@@ -223,7 +230,8 @@
         "licenseLink": null,
         "url": "https://huggingface.co/lerobot/smolvla_base/raw/5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6/README.md",
         "sha256": "1c4eab155e159a5fd3fd6c4d5f770c43f056665d73e11c0584e47f8b824d3c98"
-      }
+      },
+      "reviewedAt": "2026-12-17"
     },
     {
       "project": "UniVLA",
@@ -252,7 +260,8 @@
         "licenseLink": null,
         "url": "https://huggingface.co/qwbu/univla-7b/raw/968e2896809c00968e8fd936e052476ce5ac1bd0/README.md",
         "sha256": "1f5a4c83d0c3a7a8f0d6dcfbed004a866fdbe1ba9771e0c25d5ad2e058cebcbc"
-      }
+      },
+      "reviewedAt": "2026-12-17"
     },
     {
       "project": "X-VLA",
@@ -281,7 +290,8 @@
         "licenseLink": null,
         "url": "https://huggingface.co/2toINF/X-VLA-Libero/raw/129e71460678b7236cee6fc9707f09d9fa0c3590/README.md",
         "sha256": "23d93eb3072c8f2e50e0c136fd6a4ee4b9cc51a327d5c4f9d9c9c9ad6251a856"
-      }
+      },
+      "reviewedAt": "2026-12-17"
     },
     {
       "project": "OpenVLA-OFT",
@@ -310,7 +320,8 @@
         "licenseLink": null,
         "url": "https://huggingface.co/moojink/openvla-7b-oft-finetuned-libero-spatial/raw/6d0231af0e48c5985f1ff86908f4674b84bc049b/README.md",
         "sha256": "ae0865fc0b8b3f615ff266a679f36f78f6a84141884a33271d3091ff8d7f1d15"
-      }
+      },
+      "reviewedAt": "2026-12-17"
     },
     {
       "project": "RoboFlamingo",
@@ -339,7 +350,8 @@
         "licenseLink": null,
         "url": "https://huggingface.co/roboflamingo/RoboFlamingo/raw/b08c0a2ac4d2a92927ddc066e3eb077319bc5a94/README.md",
         "sha256": "773711ee985bc8b1667af7816c01993cd300fa9f0736e764ea38a537c8c135c7"
-      }
+      },
+      "reviewedAt": "2026-12-17"
     },
     {
       "project": "Octo",
@@ -369,7 +381,8 @@
         "licenseLink": null,
         "url": "https://huggingface.co/rail-berkeley/octo-base-1.5/raw/ee3c10e8edd6ce2e8b1e8744d3c6fba4097bed48/README.md",
         "sha256": "0a0491b6bb70312e6b52d5131e88b9e4eb70d4e32e54053545ab9e2639a340e6"
-      }
+      },
+      "reviewedAt": "2026-12-17"
     },
     {
       "project": "Magma",
@@ -399,7 +412,8 @@
         "licenseLink": null,
         "url": "https://huggingface.co/microsoft/Magma-8B/raw/4159b1dedade8f88b5bbaaae7810299dee5228f5/README.md",
         "sha256": "ada796263727e74e22e3c7a531c62c04fbeb62165761e37528314d9d8f9645a6"
-      }
+      },
+      "reviewedAt": "2026-12-17"
     },
     {
       "project": "SpatialVLA",
@@ -424,7 +438,8 @@
         "licenseLink": null,
         "url": "https://huggingface.co/IPEC-COMMUNITY/spatialvla-4b-224-pt/raw/886c4557dfde53b44c0f74fde7d89bf83a26c3cd/README.md",
         "sha256": "92c62c36d6a017c75d201025f23771b74aeb93774335aaff0d902f4fe23b854c"
-      }
+      },
+      "reviewedAt": "2026-12-17"
     },
     {
       "project": "LingBot-VLA",
@@ -454,7 +469,8 @@
         "licenseLink": null,
         "url": "https://huggingface.co/robbyant/lingbot-vla-4b/raw/87712223fb463f0f6a6565f8feba64c35418e393/README.md",
         "sha256": "fea3f990adccdbc419cf37eb7d64329b6f0b8cfe7db63a1fa1926503c2afaa3e"
-      }
+      },
+      "reviewedAt": "2026-12-17"
     },
     {
       "project": "VLA-Adapter",
@@ -484,7 +500,8 @@
         "licenseLink": null,
         "url": "https://huggingface.co/VLA-Adapter/LIBERO-Long-Pro/raw/9e21d603e53c8602919b9a1d90201b329e673f6b/README.md",
         "sha256": "1de604745b8c33192266a6f042f6d0e68fa73df1eea2213156fb509afef5939f"
-      }
+      },
+      "reviewedAt": "2026-12-17"
     },
     {
       "project": "OpenHelix",
@@ -504,7 +521,8 @@
           "sha256": "0c1710bf27fc7c4827e518235d6ea91af0bcf2ebf98410795500272151669ee4"
         }
       ],
-      "reviewPath": "reviews/2026-12-17-round-2.md"
+      "reviewPath": "reviews/2026-12-17-round-2.md",
+      "reviewedAt": "2026-12-17"
     },
     {
       "project": "ReconVLA",
@@ -534,7 +552,8 @@
         "licenseLink": null,
         "url": "https://huggingface.co/zzyzyzy/ReconVLA/raw/8fbe73e804f22abe67f7080e54dde21a37809315/README.md",
         "sha256": "0ca377fc1556c6c0b37e0a24a39d2e9c85c1a1e7edef28626d56029dfb96a631"
-      }
+      },
+      "reviewedAt": "2026-12-17"
     },
     {
       "project": "LLaVA-VLA",
@@ -564,7 +583,8 @@
         "licenseLink": null,
         "url": "https://huggingface.co/chenpyyy/LLaVA-VLA/raw/a93c870d60149c9db13fb144a6438c3db8cd32c7/README.md",
         "sha256": "d8d7a46d41a1a37fe4f0a5f637bf55c649310185329127d8a2204632e480be17"
-      }
+      },
+      "reviewedAt": "2026-12-17"
     },
     {
       "project": "RT-1 Robotics Transformer",
@@ -584,7 +604,8 @@
           "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
         }
       ],
-      "reviewPath": "reviews/2026-12-17-round-2.md"
+      "reviewPath": "reviews/2026-12-17-round-2.md",
+      "reviewedAt": "2026-12-17"
     },
     {
       "project": "RoboVLMs",
@@ -614,7 +635,8 @@
         "licenseLink": null,
         "url": "https://huggingface.co/robovlms/RoboVLMs/raw/9c27425fa2bbd226b7d1449b492dbaeb68b675ee/README.md",
         "sha256": "aa9335cace654c14f3e28298a9208a303f59ad5e70216ab900bdba628bf5f4ba"
-      }
+      },
+      "reviewedAt": "2026-12-17"
     },
     {
       "project": "TinyVLA",
@@ -634,7 +656,8 @@
           "sha256": "4666c312da313e6c46929f6695d06cf98a2e7359b9c7dcbb0ea232d01b32cd42"
         }
       ],
-      "reviewPath": "reviews/2026-12-17-round-2.md"
+      "reviewPath": "reviews/2026-12-17-round-2.md",
+      "reviewedAt": "2026-12-17"
     },
     {
       "project": "SageVLA-A series / former InternVLA-A",
@@ -669,7 +692,116 @@
         "licenseLink": null,
         "url": "https://huggingface.co/InternRobotics/SageVLA-A2-base/raw/de8f3625c0e65c2b8a9601bf6b0e59df76b60f7a/README.md",
         "sha256": "6ab515671d8cb9dd8a3646127945ef400f782ef0f9e2de0e59978032706c0957"
+      },
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "project": "ActiveAlign",
+      "category": "Adaptation and language-conditioned implementations",
+      "reviewedAt": "2026-12-19",
+      "reviewPath": "reviews/2026-12-19.md",
+      "paper": "https://arxiv.org/abs/2610.23378v1",
+      "pdfSha256": "ccc38b9ec2f540fa54d650498ee8c60d7b961a9ddafe6116b8435166f6f1956f"
+    },
+    {
+      "project": "EgoCraft",
+      "category": "Model families and released policies",
+      "reviewedAt": "2026-12-19",
+      "reviewPath": "reviews/2026-12-19.md",
+      "paper": "https://arxiv.org/abs/2612.29351v1",
+      "pdfSha256": "3330b25b1b1bcbb54c5ccfec22af381173f633d3336a0f4301da737cfc52504f",
+      "repository": "https://github.com/AgibotTech/EgoCraft",
+      "sourceRevision": "70dc39e8a8e05c2320e3fea0a7d82e8f571aa155",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/AgibotTech/EgoCraft/blob/70dc39e8a8e05c2320e3fea0a7d82e8f571aa155/README.md",
+          "sha256": "5e2d48958a559a742f37a642bfc31709709bc823360adb802ff6df026c64efed"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/AgibotTech/EgoCraft/blob/70dc39e8a8e05c2320e3fea0a7d82e8f571aa155/LICENSE",
+          "sha256": "df8cc0ae3471e5ad536d16bc0ca213d191a8733274d5dc6f31d957f1be0e98ac"
+        }
+      ],
+      "modelCard": {
+        "model": "agibot-world/EgoCraft-4B-Base",
+        "commit": "d3e41e7437c20d124cf6ac7aa08057c38c8fed5c",
+        "gated": false,
+        "license": null,
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/agibot-world/EgoCraft-4B-Base/raw/d3e41e7437c20d124cf6ac7aa08057c38c8fed5c/README.md",
+        "sha256": "f2eb49fd868bfe7ffdbbb7977be1c36d904f86f97d27dd5a811e4e4f6aa48da7"
       }
+    },
+    {
+      "project": "KA-VLA",
+      "category": "Spatial grounding and action representations",
+      "reviewedAt": "2026-12-19",
+      "reviewPath": "reviews/2026-12-19.md",
+      "paper": "https://arxiv.org/abs/2612.22208v1",
+      "pdfSha256": "e2729631ec3dd438c79580f61ddf89344b6d93f668d5fdcec376e6e814570a5e"
+    },
+    {
+      "project": "Graph2Act-VLA",
+      "category": "Dual-system and hierarchical policies",
+      "reviewedAt": "2026-12-19",
+      "reviewPath": "reviews/2026-12-19.md",
+      "paper": "https://arxiv.org/abs/2612.28606v1",
+      "pdfSha256": "8cc87867507fe8e0dd4b55bc31518acd85e41b4710c4564e49d34a1b1c237376"
+    },
+    {
+      "project": "Native-RUA",
+      "category": "Dual-system and hierarchical policies",
+      "reviewedAt": "2026-12-19",
+      "reviewPath": "reviews/2026-12-19.md",
+      "paper": "https://arxiv.org/abs/2612.28879v1",
+      "pdfSha256": "23c84eed9d9e82dc2e9ad77fe1352e76b9b1e05fa0f9d46c5491ea09db06dfe4",
+      "repository": "https://github.com/WZDTHU/NativeRUA",
+      "sourceRevision": "f312c495556b435a68de48949a8e689631d53d8e",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/WZDTHU/NativeRUA/blob/f312c495556b435a68de48949a8e689631d53d8e/README.md",
+          "sha256": "e2f61c7c674b49820f59f50e49b24c2641e0c714cd200f905d686b496ac04ac8"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/WZDTHU/NativeRUA/blob/f312c495556b435a68de48949a8e689631d53d8e/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "modelCard": {
+        "model": "Good-Fellow/NativeRUA-9B-Libero",
+        "commit": "4574156a40f671f90a7bbc98a802f74a4e0c4f51",
+        "gated": false,
+        "license": "apache-2.0",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/Good-Fellow/NativeRUA-9B-Libero/raw/4574156a40f671f90a7bbc98a802f74a4e0c4f51/README.md",
+        "sha256": "a717bfdc6756c18f1426e019fdd74ed505eb73d64eaaade764517f49695d73be"
+      }
+    },
+    {
+      "project": "SOFT-VLA",
+      "category": "Training implementations and compact backbones",
+      "reviewedAt": "2026-12-19",
+      "reviewPath": "reviews/2026-12-19.md",
+      "paper": "https://arxiv.org/abs/2612.28667v1",
+      "pdfSha256": "8905d3429265b84551fd76d13c52d42f82a6cfbcea53ee431db4bb6e774bd3ed",
+      "repository": "https://github.com/nilay121/Soft-VLA",
+      "sourceRevision": "30d9ed4a128d16cad975fa71738f15108d0d2408",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/nilay121/Soft-VLA/blob/30d9ed4a128d16cad975fa71738f15108d0d2408/README.md",
+          "sha256": "ac32548d35a583bcef412ad992461674a9d42d56a96cff5f2bd1f2fd1b866690"
+        }
+      ]
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 A curated guide to vision-language-action (VLA) models for robotics: language-conditioned action prediction, released checkpoints, fine-tuning methods and inference interfaces.
 
-**24 curated projects and resources.** Source review: **2026-12-17**. Read the [project reviews and findings](reviews/2026-12-17.md), with [exact source revisions](reviews/sources.json). See the [research expansion](reviews/2026-12-17-round-2.md) for additional project reviews.
+**30 curated projects and resources.** The [December 19, 2026 review](reviews/2026-12-19.md) covers six papers on learning from human video, adapting to new viewpoints and robots, and planning multi-step actions. See the [initial review](reviews/2026-12-17.md), [second review](reviews/2026-12-17-round-2.md) and [pinned sources](reviews/sources.json) for the full record.
 
 The focus is the connection from images and instructions to robot actions. General vision-language models without an action interface belong elsewhere. World-model planning and joint future/action prediction are covered in RoboWMA; overlapping methods may be cross-linked. Released weights, training code and evaluation recipes are distinct artifacts.
 
@@ -28,6 +28,7 @@ The focus is the connection from images and instructions to robot actions. Gener
 | Project · official source | What it provides | Available artifacts and conditions |
 |---|---|---|
 | [CogACT](https://github.com/microsoft/CogACT) | Componentized VLA with a vision-language cognition backbone and diffusion action module. | Code, checkpoint links, SimplerEnv evaluation and a server/client deployment example; retain source-dataset action normalization. [MIT code](https://github.com/microsoft/CogACT/blob/b174a1b86deedfab4d198d935207e7bb0527994e/LICENSE). |
+| [EgoCraft](https://github.com/AgibotTech/EgoCraft) | Learns actions and future visual features from first-person human video and robot demonstrations. | [Paper](https://arxiv.org/abs/2612.29351v1), [Apache-2.0 code](https://github.com/AgibotTech/EgoCraft/blob/70dc39e8a8e05c2320e3fea0a7d82e8f571aa155/LICENSE) and [4B base checkpoint](https://huggingface.co/agibot-world/EgoCraft-4B-Base/blob/d3e41e7437c20d124cf6ac7aa08057c38c8fed5c/README.md) for fine-tuning. The card leaves weight terms unspecified. |
 | [InternVLA-M1](https://github.com/InternRobotics/InternVLA-M1) | Spatially guided training framework with separate language and action heads. | MIT code; the reviewed [main checkpoint card](https://huggingface.co/InternRobotics/InternVLA-M1) declares CC BY-NC-SA 4.0 weights. Inspect task-specific checkpoint terms. [MIT code](https://github.com/InternRobotics/InternVLA-M1/blob/7f42cf279a3b15d79507b632d37921f5f2f073ba/LICENSE). |
 | [Isaac GR00T](https://github.com/NVIDIA/Isaac-GR00T) | Humanoid-oriented action models with embodiment interfaces and fine-tuning workflows. | Code and publisher checkpoint links; model weights use separate NVIDIA terms and dependencies can require gated access. [Apache-2.0 code](https://github.com/NVIDIA/Isaac-GR00T/blob/83485ee431d67abd90f3d7032e917df368bef05f/LICENSE). |
 | [LingBot-VLA](https://github.com/Robbyant/lingbot-vla) | Vision-language-action model with depth and non-depth variants and robot-specific post-training. | Publisher weights and LeRobot v3 post-training paths; depth models require additional geometry/depth components and the matching observation schema. [Apache-2.0 source](https://github.com/Robbyant/lingbot-vla/blob/4eb34b7693a0565c67433f8fac9c59a2e67eb60b/LICENSE). |
@@ -44,6 +45,7 @@ The focus is the connection from images and instructions to robot actions. Gener
 
 | Project · official source | What it provides | Available artifacts and conditions |
 |---|---|---|
+| [ActiveAlign](https://arxiv.org/abs/2610.23378v1) | Adapts manipulation policies to the views and arm positions reached after a camera move. | [Paper](https://arxiv.org/pdf/2610.23378v1) with perturbed starts across 40 LIBERO tasks. Code and checkpoints unverified. |
 | [LLaVA-VLA](https://github.com/OpenHelix-Team/LLaVA-VLA) | LLaVA-based policy combining multi-view images, proprioception, language and action chunks. | Training/evaluation code and 7B/compact checkpoint links; choose the matching vision tower, base model and robot action conventions. [MIT source](https://github.com/OpenHelix-Team/LLaVA-VLA/blob/cadf9e0cc807a96810a28bfdb2e3c694c1e696da/LICENSE). |
 | [OpenVLA-OFT](https://github.com/moojink/openvla-oft) | OpenVLA adaptation and action-chunk inference implementation with benchmark evaluation examples. | Fine-tuned checkpoint links; inherited OpenVLA/base-model licenses and normalization requirements still apply. [MIT code](https://github.com/moojink/openvla-oft/blob/e4287e94541f459edc4feabc4e181f537cd569a8/LICENSE). |
 | [RoboFlamingo](https://github.com/RoboFlamingo/RoboFlamingo) | Fine-tunes pretrained vision-language backbones for language-conditioned robot manipulation. | Publisher checkpoint links; vision/language backbones and CALVIN evaluation dependencies have separate requirements. [MIT code](https://github.com/RoboFlamingo/RoboFlamingo/blob/1475a07d043a62bb07ab11abfc71115bb72e2a16/LICENSE). |
@@ -61,6 +63,7 @@ The focus is the connection from images and instructions to robot actions. Gener
 
 | Project · official source | What it provides | Available artifacts and conditions |
 |---|---|---|
+| [KA-VLA](https://arxiv.org/abs/2612.22208v1) | Encodes each arm’s joint geometry and current pose so one policy can control different robot bodies. | [Paper](https://arxiv.org/pdf/2612.22208v1) with Aloha-AgileX held out during downstream adaptation. Code and checkpoints unverified. |
 | [ReconVLA](https://github.com/OpenHelix-Team/ReconVLA) | VLA with reconstructive visual supervision for target grounding and discrete action prediction. | Source, training/evaluation instructions and model links; visual reconstruction dependencies and action checkpoints are distinct artifacts. [MIT source](https://github.com/OpenHelix-Team/ReconVLA/blob/047ccd9f3278161dcf82d731716e466e1209ef1c/LICENSE). |
 | [SpatialVLA](https://github.com/SpatialVLA/SpatialVLA) | Spatially enhanced VLA using a PaliGemma backbone and spatial action tokenization. | Source, training/evaluation paths and publisher checkpoint links; README declares MIT but the linked root license was not confirmed. Review inherited Gemma terms. [Source terms](https://github.com/SpatialVLA/SpatialVLA); a root license file was not confirmed. |
 
@@ -68,12 +71,15 @@ The focus is the connection from images and instructions to robot actions. Gener
 
 | Project · official source | What it provides | Available artifacts and conditions |
 |---|---|---|
+| [Graph2Act-VLA](https://arxiv.org/abs/2612.28606v1) | Predicts where objects should be at each stage, then uses 3D waypoints to guide short action sequences. | [Paper](https://arxiv.org/pdf/2612.28606v1) with simulation and physical Franka and AgileX trials. Code and checkpoints unverified. |
+| [Native-RUA](https://github.com/WZDTHU/NativeRUA) | Generates Python subgoals from camera images and robot state. A calibrated runtime executes motions and returns observations for replanning. | [Paper](https://arxiv.org/abs/2612.28879v1), [Apache-2.0 code](https://github.com/WZDTHU/NativeRUA/blob/f312c495556b435a68de48949a8e689631d53d8e/LICENSE) and [9B LIBERO checkpoint](https://huggingface.co/Good-Fellow/NativeRUA-9B-Libero/blob/4574156a40f671f90a7bbc98a802f74a4e0c4f51/README.md). Requires matching motion primitives and camera calibration. |
 | [OpenHelix](https://github.com/OpenHelix-Team/OpenHelix) | Open research implementation combining a language/vision system with a separate robot-action policy. | Source and checkpoint folder links; this community research implementation is separate from Figure’s proprietary Helix product. [MIT source](https://github.com/OpenHelix-Team/OpenHelix/blob/d88867fa56977f401a7c89d62b9ebce87d8078f0/LICENSE). |
 
 ## Training implementations and compact backbones
 
 | Project · official source | What it provides | Available artifacts and conditions |
 |---|---|---|
+| [SOFT-VLA](https://github.com/nilay121/Soft-VLA) | Uses images, language and previous pressure commands to control a simulated soft arm while replaying earlier demonstrations during training. | [Paper](https://arxiv.org/abs/2612.28667v1), [MuJoCo simulator](https://github.com/nilay121/Soft-VLA/tree/30d9ed4a128d16cad975fa71738f15108d0d2408/simulator) and [training code](https://github.com/nilay121/Soft-VLA/tree/30d9ed4a128d16cad975fa71738f15108d0d2408/VLA_control). No license or trained checkpoint confirmed. |
 | [TinyVLA](https://github.com/liyaxuanliyaxuan/TinyVLA) | Compact LLaVA/Pythia visual-language backbone combined with robot policy heads and action-data training workflows. | Training and Franka evaluation code, HDF5 data conventions and pretrained VLM backbone links; a trained robot-policy checkpoint was not confirmed. [MIT source](https://github.com/liyaxuanliyaxuan/TinyVLA/blob/94f441827b45e4f76316ef6a0ae443736dc93a5d/LICENSE). |
 
 ## Model families with noncommercial terms

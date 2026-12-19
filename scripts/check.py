@@ -37,6 +37,16 @@ seen = set()
 for project in review["projects"]:
     assert project["project"] not in seen, "Duplicate reviewed project"
     seen.add(project["project"])
+    if "paper" in project:
+        paper = project["paper"]
+        assert re.fullmatch(r"https://arxiv\.org/abs/\d{4}\.\d{5}v[1-9]\d*", paper), paper
+        assert re.fullmatch(r"[a-f0-9]{64}", project["pdfSha256"]), paper
+        assert paper in (root / project["reviewPath"]).read_text(), paper
+        row, = [r for r in rows if r.startswith(f'| [{project["project"]}](')]
+        assert paper in row, paper
+        if "repository" not in project:
+            assert row.startswith(f'| [{project["project"]}]({paper})')
+            continue
     assert re.fullmatch(r"[a-f0-9]{40}", project["sourceRevision"]), project["project"]
     assert project["files"], project["project"]
     for source in project["files"]:
@@ -46,4 +56,5 @@ for project in review["projects"]:
         card = project["modelCard"]
         assert re.fullmatch(r"[a-f0-9]{40}", card["commit"]), card["model"]
         assert re.fullmatch(r"[a-f0-9]{64}", card["sha256"]), card["model"]
-print(f"Verified {len(seen)} historical review records and pinned source identities.")
+assert {name.casefold() for name in seen} == set(names), "Catalog and review names differ"
+print(f"Verified {len(seen)} review records and pinned source identities.")
