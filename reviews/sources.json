@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-12-19",
+  "reviewedAt": "2026-12-22",
   "method": "Official papers, source repositories and selected model cards. No independent execution.",
   "projects": [
     {
@@ -802,6 +802,55 @@
           "sha256": "ac32548d35a583bcef412ad992461674a9d42d56a96cff5f2bd1f2fd1b866690"
         }
       ]
+    },
+    {
+      "project": "Datum-4B",
+      "category": "Model families and released policies",
+      "reviewedAt": "2026-12-22",
+      "reviewPath": "reviews/2026-12-22.md",
+      "paper": "https://arxiv.org/abs/2612.35146v1",
+      "pdfSha256": "8b6f7c3cd09a2420b23749a17636e51ae5b3931ef9c9a18b10a5b6378b5cfc3c",
+      "repository": "https://github.com/bennidict23/Datum-4B",
+      "sourceRevision": "e54223a0f1c68b2d1924039c390d9fe511d30624",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/bennidict23/Datum-4B/blob/e54223a0f1c68b2d1924039c390d9fe511d30624/README.md",
+          "sha256": "3d3f07f9eae9b68c80fd2418c73e304ccf23fb6db297fed5543eae439ef8725d"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/bennidict23/Datum-4B/blob/e54223a0f1c68b2d1924039c390d9fe511d30624/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "modelCards": [
+        {
+          "model": "benni23/Datum-4B-SFT",
+          "commit": "1c1cc38956bcbc6b1d5d2d1cec645e5de7527ad7",
+          "gated": false,
+          "license": "apache-2.0",
+          "url": "https://huggingface.co/benni23/Datum-4B-SFT/raw/1c1cc38956bcbc6b1d5d2d1cec645e5de7527ad7/README.md",
+          "sha256": "0237a2da2bd38d59a05ee3329c5f5b044aea8c0880b2a6fe63ef1325b7ad98ea"
+        },
+        {
+          "model": "benni23/Datum-4B-RL",
+          "commit": "841a28cbcf8b6f4a3d45ef74a111e619263945a7",
+          "gated": false,
+          "license": "apache-2.0",
+          "url": "https://huggingface.co/benni23/Datum-4B-RL/raw/841a28cbcf8b6f4a3d45ef74a111e619263945a7/README.md",
+          "sha256": "24b1d7203e14f0c6bb3b58c70ea4fb4f74d3d0daea197a59f5bd7b8e8e4553e3"
+        }
+      ],
+      "datasetCard": {
+        "dataset": "benni23/Datum-LIBERO",
+        "commit": "0953836e71e361956720cdca9ffda728e8286209",
+        "gated": false,
+        "license": "apache-2.0",
+        "url": "https://huggingface.co/datasets/benni23/Datum-LIBERO/raw/0953836e71e361956720cdca9ffda728e8286209/README.md",
+        "sha256": "6506ac5041da760faaa5a8b8a58d1b7586c0bb08a40f0c12c0b333a0fbc9b20b"
+      }
     }
   ]
 }

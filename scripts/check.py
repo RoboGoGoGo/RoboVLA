@@ -52,9 +52,14 @@ for project in review["projects"]:
     for source in project["files"]:
         assert re.fullmatch(r"[a-f0-9]{64}", source["sha256"]), source["path"]
         assert project["sourceRevision"] in source["url"], source["path"]
-    if "modelCard" in project:
-        card = project["modelCard"]
-        assert re.fullmatch(r"[a-f0-9]{40}", card["commit"]), card["model"]
-        assert re.fullmatch(r"[a-f0-9]{64}", card["sha256"]), card["model"]
+    cards = list(project.get("modelCards", []))
+    for key in ("modelCard", "datasetCard"):
+        if key in project:
+            cards.append(project[key])
+    for card in cards:
+        name = card.get("model") or card["dataset"]
+        assert re.fullmatch(r"[a-f0-9]{40}", card["commit"]), name
+        assert card["commit"] in card["url"], name
+        assert re.fullmatch(r"[a-f0-9]{64}", card["sha256"]), name
 assert {name.casefold() for name in seen} == set(names), "Catalog and review names differ"
 print(f"Verified {len(seen)} review records and pinned source identities.")
