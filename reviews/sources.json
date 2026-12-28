@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-12-22",
+  "reviewedAt": "2026-12-28",
   "method": "Official papers, source repositories and selected model cards. No independent execution.",
   "projects": [
     {
@@ -850,6 +850,34 @@
         "license": "apache-2.0",
         "url": "https://huggingface.co/datasets/benni23/Datum-LIBERO/raw/0953836e71e361956720cdca9ffda728e8286209/README.md",
         "sha256": "6506ac5041da760faaa5a8b8a58d1b7586c0bb08a40f0c12c0b333a0fbc9b20b"
+      }
+    },
+    {
+      "repository": "https://github.com/DAVIAN-Robotics/PointmapVLA",
+      "sourceRevision": "cbe2d2be3911a27a4428fd5830196776daf88d09",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/DAVIAN-Robotics/PointmapVLA/blob/cbe2d2be3911a27a4428fd5830196776daf88d09/README.md",
+          "sha256": "611f6e4dd36ebd167bbd9f6120e8c281e632dcf1671995b330ff55df1dc1a722"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/DAVIAN-Robotics/PointmapVLA/blob/cbe2d2be3911a27a4428fd5830196776daf88d09/LICENSE",
+          "sha256": "58444c80b3da10112938eadea564a945d59281fc0247d1e770b5b7874a236771"
+        }
+      ],
+      "project": "PointmapVLA",
+      "category": "Spatial grounding and action representations",
+      "reviewPath": "reviews/2026-12-28.md",
+      "modelCard": {
+        "model": "DAVIAN-Robotics/PointmapVLA-Longer-LIBERO",
+        "commit": "2a80e2b68329ee6cbe2b70b5363f647347c2c7c8",
+        "gated": false,
+        "license": "mit",
+        "url": "https://huggingface.co/DAVIAN-Robotics/PointmapVLA-Longer-LIBERO/raw/2a80e2b68329ee6cbe2b70b5363f647347c2c7c8/README.md",
+        "sha256": "2df7dee39574d0552da4673b0a6468a926e140229ef5c301254a5c97b80c118b"
       }
     }
   ]

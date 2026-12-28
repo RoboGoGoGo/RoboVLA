@@ -4,7 +4,7 @@
 
 A curated guide to vision-language-action (VLA) models for robotics: language-conditioned action prediction, released checkpoints, fine-tuning methods and inference interfaces.
 
-**31 curated projects and resources.** The [December 22, 2026 review](reviews/2026-12-22.md) examines how Datum-4B learns robot commands from scripted demonstrations. Earlier reviews cover [six studies of robot learning and transfer](reviews/2026-12-19.md), the [initial catalog](reviews/2026-12-17.md) and its [second round](reviews/2026-12-17-round-2.md). See the [pinned sources](reviews/sources.json) for exact revisions.
+**32 curated projects and resources.** [PointmapVLA review, December 28, 2026](reviews/2026-12-28.md). The [December 22, 2026 review](reviews/2026-12-22.md) examines how Datum-4B learns robot commands from scripted demonstrations. Earlier reviews cover [six studies of robot learning and transfer](reviews/2026-12-19.md), the [initial catalog](reviews/2026-12-17.md) and its [second round](reviews/2026-12-17-round-2.md). See the [pinned sources](reviews/sources.json) for exact revisions.
 
 The focus is the connection from images and instructions to robot actions. General vision-language models without an action interface belong elsewhere. World-model planning and joint future/action prediction are covered in RoboWMA; overlapping methods may be cross-linked. Released weights, training code and evaluation recipes are distinct artifacts.
 
@@ -65,6 +65,7 @@ The focus is the connection from images and instructions to robot actions. Gener
 | Project · official source | What it provides | Available artifacts and conditions |
 |---|---|---|
 | [KA-VLA](https://arxiv.org/abs/2612.22208v1) | Encodes each arm’s joint geometry and current pose so one policy can control different robot bodies. | [Paper](https://arxiv.org/pdf/2612.22208v1) with Aloha-AgileX held out during downstream adaptation. Code and checkpoints unverified. |
+| [PointmapVLA](https://github.com/DAVIAN-Robotics/PointmapVLA) | Combines RGB views with per-pixel 3D coordinates in the robot base frame to predict action sequences. | [Longer LIBERO weights](https://huggingface.co/DAVIAN-Robotics/PointmapVLA-Longer-LIBERO) and simulation evaluation scripts. [MIT code](https://github.com/DAVIAN-Robotics/PointmapVLA/blob/cbe2d2be3911a27a4428fd5830196776daf88d09/LICENSE). |
 | [ReconVLA](https://github.com/OpenHelix-Team/ReconVLA) | VLA with reconstructive visual supervision for target grounding and discrete action prediction. | Source, training/evaluation instructions and model links; visual reconstruction dependencies and action checkpoints are distinct artifacts. [MIT source](https://github.com/OpenHelix-Team/ReconVLA/blob/047ccd9f3278161dcf82d731716e466e1209ef1c/LICENSE). |
 | [SpatialVLA](https://github.com/SpatialVLA/SpatialVLA) | Spatially enhanced VLA using a PaliGemma backbone and spatial action tokenization. | Source, training/evaluation paths and publisher checkpoint links; README declares MIT but the linked root license was not confirmed. Review inherited Gemma terms. [Source terms](https://github.com/SpatialVLA/SpatialVLA); a root license file was not confirmed. |
 
